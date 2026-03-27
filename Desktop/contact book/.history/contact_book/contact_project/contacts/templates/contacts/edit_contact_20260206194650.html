@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Contact</title>
+</head>
+<body>
+
+<h1>Edit Contact</h1>
+
+<form method="POST">
+
+    {% csrf_token %}
+
+    {{ form.as_p }}
+
+    <button type="submit">Update Contact</button>
+
+</form>
+<form method="POST" enctype="multipart/form-data">
+
+<a href="/tasks/">Back</a>
+
+</body>
+</html>
